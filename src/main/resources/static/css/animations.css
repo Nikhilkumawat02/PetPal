@@ -1,0 +1,20 @@
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-25px) scale(1.08); }
+}
+
+@keyframes wiggle {
+    0%, 100% { transform: rotate(0); }
+    25% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+}
+
+#petIcon.active {
+    animation: bounce 0.6s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #petIcon, .pet-circle, .auth-pet {
+        animation: none !important;
+    }
+}

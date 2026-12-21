@@ -1,0 +1,21 @@
+
+{
+    "id": "./",
+    "name": "PetPal - Virtual Pet Care",
+    "short_name": "PetPal",
+    "description": "Adopt, play and care for your virtual pet.",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#FFF1DC",
+    "theme_color": "#CDB4DB",
+    "orientation": "any",
+    "icons": [
+        {
+            "src": "assets/icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

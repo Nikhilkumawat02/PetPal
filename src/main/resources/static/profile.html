@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | PetPal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="/js/api.js"></script>
+    <link rel="stylesheet" href="/css/toast.css">
+    <script src="/js/toast.js"></script>
+    <link rel="stylesheet" href="/css/polish.css">
+<link rel="manifest" href="manifest.json"></head>
+<body data-page="profile">
+
+<nav class="navbar">
+    <a href="dashboard.html" class="logo">🐾 PetPal</a>
+    <a href="dashboard.html">Dashboard</a>
+</nav>
+
+<main class="page">
+    <h1>👤 My Profile</h1>
+
+    <div class="profile-card">
+        <div class="item-icon" id="preview"></div>
+        <h2 id="name"></h2>
+
+        <p>Pet Type: <span id="type"></span></p>
+        <p>Level: <span id="level"></span></p>
+        <p>Coins: <span id="balance"></span></p>
+
+        <input id="newName" maxlength="25"
+               placeholder="Change pet name">
+
+        <button class="btn" onclick="renamePet()">
+            Save Name
+        </button>
+
+        <p id="notice" aria-live="polite"></p>
+    </div>
+</main>
+
+<script src="js/store.js"></script>
+<script src="js/app.js"></script></body>
+</html>

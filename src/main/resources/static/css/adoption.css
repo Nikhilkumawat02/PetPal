@@ -1,0 +1,78 @@
+
+.adoption {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.adoption h1 {
+    font-size: clamp(28px, 5vw, 45px);
+    margin-bottom: 15px;
+}
+
+.pet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.pet-card {
+    background: white;
+    padding: 30px 15px;
+    border: 3px solid transparent;
+    border-radius: 25px;
+    color: #493B58;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pet-card span {
+    display: block;
+    font-size: 100px;
+    margin-bottom: 20px;
+}
+
+.pet-card h2 {
+    margin-bottom: 10px;
+}
+
+.pet-card:hover {
+    transform: translateY(-8px);
+}
+
+.pet-card.selected {
+    border-color: #A78BC9;
+    background: #F3E9FA;
+}
+
+#adoptionForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 350px;
+    margin: auto;
+}
+
+#adoptionForm input {
+    padding: 16px;
+    border: 1px solid #CDB4DB;
+    border-radius: 15px;
+    font-size: 16px;
+}
+
+#adoptionForm button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .pet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pet-card span {
+        font-size: 75px;
+    }
+}

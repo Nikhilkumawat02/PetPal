@@ -1,0 +1,31 @@
+.petpal-toast {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #F5EBFF;
+    color: #493B58;
+    padding: 16px 24px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px #493b5826;
+    font-size: 15px;
+    font-weight: 600;
+    z-index: 9999;
+    max-width: calc(100vw - 50px);
+    animation: toastIn 0.3s ease;
+}
+
+.petpal-toast.error {
+    background: #FFE4E4;
+    color: #A33B3B;
+}
+
+@keyframes toastIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

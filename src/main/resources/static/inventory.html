@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | PetPal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="/js/api.js"></script>
+    <link rel="stylesheet" href="/css/toast.css">
+    <script src="/js/toast.js"></script>
+    <link rel="stylesheet" href="/css/polish.css">
+<link rel="manifest" href="manifest.json"></head>
+<body data-page="inventory">
+
+<nav class="navbar">
+    <a href="dashboard.html" class="logo">🐾 PetPal</a>
+    <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="shop.html">Shop</a>
+        <a href="customize.html">Customize</a>
+    </div>
+</nav>
+
+<main class="page">
+    <h1>🎒 My Inventory</h1>
+    <p>All your purchased items.</p>
+    <div class="page-grid" id="items"></div>
+    <p id="notice" aria-live="polite"></p>
+</main>
+
+<script src="js/store.js"></script>
+<script src="js/app.js"></script></body>
+</html>

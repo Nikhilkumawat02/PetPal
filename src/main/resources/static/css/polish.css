@@ -1,0 +1,68 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    animation: pageEnter 0.4s ease;
+}
+
+button, .btn, .pet-card, .item-card {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background-color 0.25s ease;
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px #a78bc94d;
+}
+
+button:active, .btn:active {
+    transform: scale(0.96);
+}
+
+.pet-card:hover, .item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #493b5820;
+}
+
+.pet-card.selected {
+    outline: 3px solid #A78BC9;
+    background: #F5EBFF;
+}
+
+input:focus {
+    outline: 2px solid #A78BC9;
+    outline-offset: 2px;
+}
+
+#petIcon {
+    animation: petFloat 3s ease-in-out infinite;
+}
+
+#petIcon.active {
+    animation: petBounce 0.5s ease;
+}
+
+@keyframes pageEnter {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes petFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes petBounce {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2) rotate(8deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

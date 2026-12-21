@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | PetPal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script src="/js/api.js"></script>
+    <link rel="stylesheet" href="/css/toast.css">
+    <script src="/js/toast.js"></script>
+    <link rel="stylesheet" href="/css/polish.css">
+<link rel="manifest" href="manifest.json"></head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">🐾 PetPal</a>
+        <div class="nav-links">
+            <a href="shop.html">Shop</a>
+            <a href="inventory.html">Inventory</a>
+            <a href="customize.html">Customize</a>
+            <a href="profile.html">Profile</a>
+            <strong>🪙 <span id="coins">0</span></strong>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+
+        <div class="pet-room">
+            <p>MY VIRTUAL PET</p>
+            <div id="petIcon">🐱</div>
+            <h1 id="petName">Mochi</h1>
+            <p id="petStatus">Happy</p>
+            <p>Level <span id="level">1</span></p>
+        </div>
+
+        <div class="stats-card">
+            <h2>Pet Status</h2>
+
+            <div class="stat">
+                <label>🍖 Hunger</label>
+                <progress id="hunger" max="100"></progress>
+            </div>
+
+            <div class="stat">
+                <label>💖 Happiness</label>
+                <progress id="happiness" max="100"></progress>
+            </div>
+
+            <div class="stat">
+                <label>⚡ Energy</label>
+                <progress id="energy" max="100"></progress>
+            </div>
+
+            <div class="stat">
+                <label>💚 Health</label>
+                <progress id="health" max="100"></progress>
+            </div>
+
+            <div class="stat">
+                <label>⭐ XP</label>
+                <progress id="xp" max="100"></progress>
+            </div>
+
+            <div class="actions">
+                <button onclick="feedPet()">🍖 Feed</button>
+                <button onclick="playPet()">🎾 Play</button>
+                <button onclick="sleepPet()">💤 Sleep</button>
+                <button onclick="cleanPet()">🛁 Clean</button>
+            </div>
+
+            <p id="message" aria-live="polite">Take care of your pet!</p>
+        </div>
+
+    </main>
+
+    <script src="js/pet.js"></script>
+<script src="js/app.js"></script></body>
+</html>

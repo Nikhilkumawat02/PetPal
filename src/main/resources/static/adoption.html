@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt a Pet | PetPal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/adoption.css">
+    <script src="/js/api.js"></script>
+    <link rel="stylesheet" href="/css/toast.css">
+    <script src="/js/toast.js"></script>
+    <link rel="stylesheet" href="/css/polish.css">
+<link rel="manifest" href="manifest.json"></head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">🐾 PetPal</a>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <main class="adoption">
+        <h1>Choose Your New Friend</h1>
+        <p>Your little adventure starts here!</p>
+
+        <div class="pet-grid">
+
+            <button class="pet-card" data-type="Cat" data-icon="🐱">
+                <span>🐱</span>
+                <h2>Cat</h2>
+                <p>Cute & Curious</p>
+            </button>
+
+            <button class="pet-card" data-type="Dog" data-icon="🐶">
+                <span>🐶</span>
+                <h2>Dog</h2>
+                <p>Loyal & Playful</p>
+            </button>
+
+            <button class="pet-card" data-type="Rabbit" data-icon="🐰">
+                <span>🐰</span>
+                <h2>Rabbit</h2>
+                <p>Sweet & Gentle</p>
+            </button>
+
+        </div>
+
+        <form id="adoptionForm">
+            <input type="text" id="petName"
+                   placeholder="Enter your pet's name"
+                   maxlength="25" required>
+
+            <button type="submit" class="btn">
+                Adopt My Pet 🐾
+            </button>
+        </form>
+    </main>
+
+    <script src="js/adoption.js"></script>
+<script src="js/app.js"></script></body>
+</html>
